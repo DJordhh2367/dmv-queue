@@ -2,8 +2,11 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
-First, run the development server:
-
+First, install the node modules with:
+```
+npm install
+```
+Then, run one of the following to develop the server
 ```bash
 npm run dev
 # or
